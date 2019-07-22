@@ -1,9 +1,10 @@
-- [](https://raw.githubusercontent.com/doombubbles/DoomBubblesMod/master/Items/Thanos/InfinityGauntlet.png) Infinity Gauntlet
-    - Power Stone: Builds an explosion that buffs you, causing your attacks to inflict %Max HP damage over time
-    - Reality Stone: Channels a beam that deals lotsa damage and applies most debuffs
-    - Mind Stone: Makes non boss enemies friendly
-    - Time Stone: Heals you to your health 5 seconds ago
-    - Soul Stone: Gives you access to your safe
+- ![](https://github.com/doombubbles/DoomBubblesMod/blob/master/Items/Thanos/InfinityGauntlet.png?raw=true) Infinity Gauntlet
+    - ![](https://github.com/doombubbles/DoomBubblesMod/blob/master/Items/Thanos/PowerStone.png?raw=true) Power Stone: Builds an explosion that buffs you, causing your attacks to inflict %Max HP damage over time
+    - ![](https://github.com/doombubbles/DoomBubblesMod/blob/master/Items/Thanos/RealityStone.png?raw=true) Reality Stone: Channels a beam that deals lotsa damage and applies most debuffs
+    - ![](https://github.com/doombubbles/DoomBubblesMod/blob/master/Items/Thanos/MindStone.png?raw=true) Mind Stone: Makes non boss enemies friendly
+    - ![](https://github.com/doombubbles/DoomBubblesMod/blob/master/Items/Thanos/TimeStone.png?raw=true) Time Stone: Heals you to your health 5 seconds ago
+    - ![](https://github.com/doombubbles/DoomBubblesMod/blob/master/Items/Thanos/SoulStone.png?raw=true) Soul Stone: Gives you access to your safe
+    - ![](https://github.com/doombubbles/DoomBubblesMod/blob/master/Items/Thanos/SpaceStone.png?raw=true) Space Stone: Teleports you to your mouse cursor
     - *Crafted with a Power Glove, all 6 Infinity Stones (Gem + 5 of each Lunar fragment) and 20 Luminite Bars at an Ancient Manipulator
 - ![](https://raw.githubusercontent.com/doombubbles/DoomBubblesMod/master/Items/HeartOfTerraria.png) Heart of Terraria
     - Now needed in the crafting of Terra- Items
