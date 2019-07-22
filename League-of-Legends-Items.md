@@ -1,0 +1,44 @@
+- ![](https://raw.githubusercontent.com/doombubbles/DoomBubblesMod/master/Items/LoL/RunicEssence.png) Runic Essence
+    - Material for LoL items
+    - *Dropped by Valoran Spirits which can spawn during the day when critters die in the Purity biome after Golem has been defeated*
+ - ![https://raw.githubusercontent.com/doombubbles/DoomBubblesMod/master/Items/LoL/BlackCleaver.png](https://raw.githubusercontent.com/doombubbles/DoomBubblesMod/master/Items/LoL/BlackCleaver.png)Black Cleaver
+    - Shoots defense cleaving axes
+    - *Crafted with The Breaker/Bloodlust Cluster, Shark Tooth Necklace and 15 Runic Essence*
+- ![https://raw.githubusercontent.com/doombubbles/DoomBubblesMod/master/Items/LoL/Botrk.png](https://raw.githubusercontent.com/doombubbles/DoomBubblesMod/master/Items/LoL/Botrk.png)Blade of the Ruined King
+    - Stronger against more powerful enemies
+    - *Crafted with True Nights Edge, Crown, 15 Runic Essence at a Mythril Anvil*
+- ![https://raw.githubusercontent.com/doombubbles/DoomBubblesMod/master/Items/LoL/CloakOfAgility.png](https://raw.githubusercontent.com/doombubbles/DoomBubblesMod/master/Items/LoL/CloakOfAgility.png) Cloak of Agility
+    - Your crit chance is 1.5x higher
+    - *Crafted with a Star Cloak, 3 Eyes of the Golems, 15 Runic Essence at Mythril Anvil*
+- ![https://raw.githubusercontent.com/doombubbles/DoomBubblesMod/master/Items/LoL/Deathcap.png](https://raw.githubusercontent.com/doombubbles/DoomBubblesMod/master/Items/LoL/Deathcap.png) Rabadon's Death Cap
+    - 10% increased magic damage
+    - Magic damage increases are 25% more effective
+    - *Crafted with a Wizard('s) Hat, Sorcerer Emblem and 15 Runic Essence at a Crystal Ball*
+- ![https://raw.githubusercontent.com/doombubbles/DoomBubblesMod/master/Items/LoL/Firecannon.png](https://raw.githubusercontent.com/doombubbles/DoomBubblesMod/master/Items/LoL/Firecannon.png)Firecannon
+    - Three round burst
+    - Fires a spread of bullets
+    - (Always gets reforged to Rapid)
+    - *Crafted with a Clockwork Assault Rifle, Shotgun and 15 Runic Essence at an Ammo Box*
+- ![https://github.com/doombubbles/DoomBubblesMod/blob/master/Items/LoL/InfinityEdge.png?raw=true](https://github.com/doombubbles/DoomBubblesMod/blob/master/Items/LoL/InfinityEdge.png?raw=true)Infinity Edge
+    - Has increased Critical Power
+    - *Crafted with a True Excalibur, Eye of the Golem and 15 Runic Essence at some water*
+- ![https://github.com/doombubbles/DoomBubblesMod/blob/master/Items/LoL/LudensEcho.png?raw=true](https://github.com/doombubbles/DoomBubblesMod/blob/master/Items/LoL/LudensEcho.png?raw=true)Luden's Echo
+    - Casts an echoing bolt of unstable magic
+    - *Crafted with a Water Bolt, 30 Souls of Night, 20 Souls of Might and 15 Runic Essence at a Crystal Ball*
+- ![https://github.com/doombubbles/DoomBubblesMod/blob/master/Items/LoL/Runaan.png?raw=true](https://github.com/doombubbles/DoomBubblesMod/blob/master/Items/LoL/Runaan.png?raw=true) Runaan's Hurricane
+    - Shoots additional homing bolts
+    - *Crafted with a Daedalus Storm Bow, 40 Living Fire Blocks and 15 Runic Essence at a Demon Altar*
+- ![https://raw.githubusercontent.com/doombubbles/DoomBubblesMod/master/Items/LoL/SteraksGage.png](https://raw.githubusercontent.com/doombubbles/DoomBubblesMod/master/Items/LoL/SteraksGage.png) Sterak's Gage
+   - Increased melee knockback and 10% increased melee speed
+   - Taking 25% of your current health activates Sterak's Fury
+   - *Crafted with a Power Glove, Warrior Emblem and 15 Runic Essence at a Tinker Workbench*
+- ![https://raw.githubusercontent.com/doombubbles/DoomBubblesMod/master/Items/LoL/RavenousHydra.png](https://raw.githubusercontent.com/doombubbles/DoomBubblesMod/master/Items/LoL/RavenousHydra.png)Ravenous Hydra
+    - Makes a Crescent on swing and hit
+    - *Crafted with an Adamantite Waraxe and 15 Runic Essence at a Mythril Anvil*
+- ![https://raw.githubusercontent.com/doombubbles/DoomBubblesMod/master/Items/LoL/TitanicHydra.png](https://raw.githubusercontent.com/doombubbles/DoomBubblesMod/master/Items/LoL/TitanicHydra.png)Titanic Hydra
+    - Makes a Cleave on swing and hit
+    - Damage scales with defense or bonus health
+    - *Crafted with a Titanium Waraxe and 15 Runic Essence at a Mythril Anvil*
+- ![https://raw.githubusercontent.com/doombubbles/DoomBubblesMod/master/Items/LoL/VoidStaff.png](https://raw.githubusercontent.com/doombubbles/DoomBubblesMod/master/Items/LoL/VoidStaff.png) Void Staff
+    - Shoots all 3 Dungeon Staff Effects
+    - *Crafted with a Shadow Beam Staff, Inferno Fork, Spectre Staff and 15 Runic Essence at a Mythril Anvil*
