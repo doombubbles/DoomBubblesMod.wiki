@@ -1,0 +1,8 @@
+- ! Laser Meteor Armor
+    - Upgrade to Meteor Armor
+    - Set Bonus makes Laser Rifle cost no mana
+    - *Crafted with Meteor Armor and Crystal Shards at a Mythril Anvil*
+- ! Martian Meteor Armor
+    - Upgrade to Laser Meteor Armor
+    - Set Bonus makes Laser Machine Gun cost no mana
+    - *Crafted with Laser Meteor Armor and Martian Conduit Plating at a Mythril Anvil*
