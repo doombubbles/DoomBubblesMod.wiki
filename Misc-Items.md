@@ -1,6 +1,13 @@
- - ![](https://raw.githubusercontent.com/doombubbles/DoomBubblesMod/master/Items/HeartOfTerraria.png) Heart of Terraria
+- [](https://raw.githubusercontent.com/doombubbles/DoomBubblesMod/master/Items/Thanos/InfinityGauntlet.png) Infinity Gauntlet
+    - Power Stone: Builds an explosion that buffs you, causing your attacks to inflict %Max HP damage over time
+    - Reality Stone: Channels a beam that deals lotsa damage and applies most debuffs
+    - Mind Stone: Makes non boss enemies friendly
+    - Time Stone: Heals you to your health 5 seconds ago
+    - Soul Stone: Gives you access to your safe
+    - *Crafted with a Power Glove, all 6 Infinity Stones (Gem + 5 of each Lunar fragment) and 20 Luminite Bars at an Ancient Manipulator
+- ![](https://raw.githubusercontent.com/doombubbles/DoomBubblesMod/master/Items/HeartOfTerraria.png) Heart of Terraria
     - Now needed in the crafting of Terra- Items
     - *Guarnteed drop from Plantera*
- - ![](https://raw.githubusercontent.com/doombubbles/DoomBubblesMod/master/Items/BrokenHeroGun.png) Broken Hero Gun
+- ![](https://raw.githubusercontent.com/doombubbles/DoomBubblesMod/master/Items/BrokenHeroGun.png) Broken Hero Gun
     - Used for upgrading certains guns to their True forms
     - *Drop from Mothron*
