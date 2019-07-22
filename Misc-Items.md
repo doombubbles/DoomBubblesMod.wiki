@@ -1,0 +1,6 @@
+ - ![](https://raw.githubusercontent.com/doombubbles/DoomBubblesMod/master/Items/HeartOfTerraria.png) Heart of Terraria
+    - Now needed in the crafting of Terra- Items
+    - *Guarnteed drop from Plantera*
+ - ![](https://raw.githubusercontent.com/doombubbles/DoomBubblesMod/master/Items/BrokenHeroGun.png) Broken Hero Gun
+    - Used for upgrading certains guns to their True forms
+    - *Drop from Mothron*
