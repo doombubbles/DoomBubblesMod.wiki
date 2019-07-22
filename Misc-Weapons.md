@@ -28,10 +28,10 @@
     - (Magic damage)
     - *Crafted with Vampire Knives and 7 Mana Stars at a Crystal Ball*
 
-- ! Phaseswords
+- ![](https://raw.githubusercontent.com/doombubbles/DoomBubblesMod/master/Items/Phase/PhaseSword.gif) Phaseswords
     - Upgrade to Phasesabers
     - *Crafted with a Phasesaber and 25 Ectoplasm at a Mythril Anvil*
 
-- ! Phaseclaymores
+- ![](https://github.com/doombubbles/DoomBubblesMod/blob/master/Items/Phase/PhaseClaymore.gif?raw=true) Phaseclaymores
     - Upgrade to Phaseswords
     - *Crafted with a Phasesword and 5 of each Lunar fragment at an Ancient Manipulator*
