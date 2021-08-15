@@ -6,9 +6,6 @@
     - ![](https://github.com/doombubbles/DoomBubblesMod/blob/master/Items/Thanos/SoulStone.png?raw=true) Soul Stone: Gives you access to your safe
     - ![](https://github.com/doombubbles/DoomBubblesMod/blob/master/Items/Thanos/SpaceStone.png?raw=true) Space Stone: Teleports you to your mouse cursor
     - *Crafted with a Power Glove, all 6 Infinity Stones (Gem + 5 of each Lunar fragment) and 20 Luminite Bars at an Ancient Manipulator
-- ![](https://raw.githubusercontent.com/doombubbles/DoomBubblesMod/master/Items/HeartOfTerraria.png) Heart of Terraria
-    - Now needed in the crafting of Terra- Items
-    - *Guarnteed drop from Plantera*
 - ![](https://raw.githubusercontent.com/doombubbles/DoomBubblesMod/master/Items/BrokenHeroGun.png) Broken Hero Gun
     - Used for upgrading certains guns to their True forms
     - *Drop from Mothron*
